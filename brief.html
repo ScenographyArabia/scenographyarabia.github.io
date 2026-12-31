@@ -3,38 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Event Brief • Scenography Arabia</title>
+<title>Brand Event Brief • Scenography Arabia</title>
 <meta name="description" content="Tell us about your brand event. Fill in the brief online and send it to Scenography Arabia. Available in English, French and Arabic.">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#24271c;--paper:#fff7e6;--card:#fffdf7;--accent:#955034;--line:#e2d8c4;--muted:#6b6557;--dark:#15251f}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Tahoma,sans-serif}
+.t{display:none}
+html[lang=en] .t.en,html[lang=fr] .t.fr,html[lang=ar] .t.ar{display:inline}
+html[lang=en] div.t.en,html[lang=fr] div.t.fr,html[lang=ar] div.t.ar,html[lang=en] p.t.en,html[lang=fr] p.t.fr,html[lang=ar] p.t.ar,html[lang=en] h1.t.en,html[lang=fr] h1.t.fr,html[lang=ar] h1.t.ar,html[lang=en] h2.t.en,html[lang=fr] h2.t.fr,html[lang=ar] h2.t.ar,html[lang=en] label.t.en,html[lang=fr] label.t.fr,html[lang=ar] label.t.ar{display:block}
 header{background:var(--dark);color:#fff9ed;padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 header a{color:inherit;text-decoration:none;font:20px Georgia,serif}
 .lang{display:flex;align-items:center;gap:8px;font-size:14px}
-.lang button{background:none;border:1px solid #fff5;color:#fff9ed;padding:6px 12px;border-radius:30px;font:inherit;font-size:14px;box-shadow:none;cursor:pointer}
+.lang button{background:none;border:1px solid #fff5;color:#fff9ed;padding:6px 12px;border-radius:30px;font:inherit;font-size:14px;cursor:pointer}
 .lang button[aria-pressed=true]{background:#fff9ed;color:var(--dark);border-color:#fff9ed}
 main{max-width:820px;margin:0 auto;padding:36px 6vw 80px}
-h1{font:normal clamp(36px,6vw,56px)/1.05 Georgia,serif;letter-spacing:-.02em;margin:6px 0 12px}
-.intro{color:var(--muted);font-size:18px;margin:0 0 8px}
-.kicker{font-weight:bold;letter-spacing:.18em;font-size:12px;color:var(--accent)}
+h1{font:normal clamp(36px,6vw,54px)/1.05 Georgia,serif;letter-spacing:-.02em;margin:6px 0 12px}
+.intro{color:var(--muted);font-size:17px;margin:0 0 8px}
+.kicker{font-weight:bold;letter-spacing:.16em;font-size:12px;color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px;margin:22px 0;box-shadow:0 6px 22px #3a2a1408}
-.card h2{font:normal 26px Georgia,serif;margin:4px 0 6px}
-.card h2 span{display:block;font:bold 12px Arial;letter-spacing:.15em;color:var(--accent);margin-bottom:6px}
-.lead{color:var(--muted);margin:0 0 18px}
+.card h2{font:normal 25px Georgia,serif;margin:4px 0 6px}
+.card h2 span.n{display:block;font:bold 12px Arial;letter-spacing:.15em;color:var(--accent);margin-bottom:6px}
+.lead{color:var(--muted);margin:0 0 16px;font-size:15px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
 .full{grid-column:1/-1}
-label{display:block;font-weight:bold;font-size:14px;margin-bottom:6px}
-label small{font-weight:normal;color:var(--muted)}
-input[type=text],input[type=email],input[type=tel],input[type=url],input[type=date],textarea{width:100%;font:16px Arial,Tahoma,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+label.f{display:block;font-weight:bold;font-size:14px;margin-bottom:6px}
+label.f small{font-weight:normal;color:var(--muted)}
+input[type=text],input[type=email],input[type=tel],input[type=url],input[type=date],textarea{width:100%;font:16px Arial,Tahoma,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
 input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px #95503522}
-textarea{min-height:96px;resize:vertical}
-.choices{display:flex;flex-wrap:wrap;gap:10px}
-.choice{position:relative}
+textarea{min-height:110px;resize:vertical}
+.sub{font-weight:bold;font-size:14px;margin:22px 0 10px;color:var(--ink)}
+.choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.choice{position:relative;display:block}
 .choice input{position:absolute;opacity:0;pointer-events:none}
-.choice span{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:40px;background:#fff;cursor:pointer;font-size:15px;user-select:none}
+.choice > span{display:block;height:100%;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;cursor:pointer;font-size:15px;line-height:1.35}
 .choice input:checked + span{background:var(--dark);color:#fff9ed;border-color:var(--dark)}
 .choice input:focus-visible + span{box-shadow:0 0 0 3px #95503544}
+.choice em{display:block;font-style:normal;font-size:13px;opacity:.75;margin-top:2px}
 .hint{font-size:14px;color:var(--muted);margin:6px 0 0}
 .note{background:#f4ead3;border-radius:12px;padding:14px 16px;font-size:14px;color:#4c4636;margin:20px 0 0}
 .submit{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
@@ -46,15 +51,15 @@ button.send:disabled{opacity:.6;cursor:wait}
 #result.err{display:block;background:#f7e4e1;color:#6e2118}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 footer{margin-top:40px;font-size:14px;color:var(--muted);text-align:center}
-html[dir=rtl] label,html[dir=rtl] h1,html[dir=rtl] h2{font-family:Tahoma,Arial,sans-serif}
+html[dir=rtl] .choice span,html[dir=rtl] label.f{text-align:right}
 @media (max-width:640px){.grid{grid-template-columns:1fr}.card{padding:22px 18px}}
 </style>
 </head>
 <body>
 <header>
-<a href="index.html" data-k="back">scenography.arabia</a>
+<a href="index.html"><span class="t en">scenography.arabia</span><span class="t fr">scenography.arabia</span><span class="t ar">scenography.arabia</span></a>
 <div class="lang" role="group" aria-label="Language">
-<span data-k="translate">Language</span>
+<span><span class="t en">Language</span><span class="t fr">Langue</span><span class="t ar">اللغة</span></span>
 <button type="button" data-l="en" aria-pressed="true">EN</button>
 <button type="button" data-l="fr" aria-pressed="false">FR</button>
 <button type="button" data-l="ar" aria-pressed="false">عربي</button>
@@ -63,174 +68,227 @@ html[dir=rtl] label,html[dir=rtl] h1,html[dir=rtl] h2{font-family:Tahoma,Arial,s
 <main>
 
 <section>
-<div class="kicker" data-k="kicker">EVENT BRIEF</div>
-<h1 data-k="h1">Tell us about your brand event</h1>
-<p class="intro" data-k="intro">Fill in what you can, and write “TBC” for open details. We reply within a few working days.</p>
+<div class="kicker"><span class="t en">BRAND EVENT BRIEF</span><span class="t fr">BRIEF D’ÉVÉNEMENT DE MARQUE</span><span class="t ar">طلب فعالية للعلامة التجارية</span></div>
+<h1><span class="t en">Your brand &amp; the occasion</span><span class="t fr">Votre marque et l’occasion</span><span class="t ar">علامتكم والمناسبة</span></h1>
+<p class="intro"><span class="t en">Choose one answer per circle group. Tick as many square boxes as you like. Please allow at least four weeks for production, and longer for large builds or international events.</span><span class="t fr">Choisissez une seule réponse par groupe de cercles. Cochez autant de cases que vous voulez. Prévoyez au moins quatre semaines pour la production, et davantage pour les grandes constructions ou les événements internationaux.</span><span class="t ar">اختاروا إجابة واحدة لكل مجموعة دوائر، وضعوا علامة على أي عدد من المربعات. يرجى ترك أربعة أسابيع على الأقل للإنتاج، وفترة أطول للتجهيزات الكبيرة أو الفعاليات الدولية.</span></p>
 </section>
 
 <form id="brief" novalidate>
 <input type="hidden" name="access_key" value="0b38b20d-cc15-46e2-a129-d005b4483c94">
-<input type="hidden" name="subject" value="New event brief from the website">
+<input type="hidden" name="subject" value="New brand event brief from the website">
 <input type="hidden" name="from_name" value="Scenography Arabia event brief">
 <div class="hp" aria-hidden="true"><label>Leave this empty <input type="checkbox" name="botcheck" tabindex="-1"></label></div>
 
 <div class="card">
-<h2><span>01</span><b data-k="s1">Who is leading the project?</b></h2>
-<p class="lead" data-k="l1">Your contact details and who makes the final decision.</p>
-<div class="grid">
-<div><label for="name" data-k="f_name">Full name and role *</label><input type="text" id="name" name="name" required autocomplete="name"></div>
-<div><label for="company" data-k="f_company">Company or brand *</label><input type="text" id="company" name="company" required></div>
-<div><label for="email" data-k="f_email">Work email *</label><input type="email" id="email" name="email" required autocomplete="email"></div>
-<div><label for="phone" data-k="f_phone">Phone / WhatsApp <small>with country code</small></label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
-<div><label for="web" data-k="f_web">Website or social profile</label><input type="url" id="web" name="website or social profile"></div>
-<div><label for="decider" data-k="f_decider">Final decision-maker and approval deadline</label><input type="text" id="decider" name="final decision-maker and approval deadline"></div>
+<h2><span class="n">01</span><span class="t en">Your contact details</span><span class="t fr">Vos coordonnées</span><span class="t ar">بيانات التواصل</span></h2>
+<div class="grid" style="margin-top:14px">
+<div><label class="f" for="name"><span class="t en">Full name *</span><span class="t fr">Nom complet *</span><span class="t ar">الاسم الكامل *</span></label><input type="text" id="name" name="full name" required autocomplete="name"></div>
+<div><label class="f" for="position"><span class="t en">Position</span><span class="t fr">Fonction</span><span class="t ar">المسمى الوظيفي</span></label><input type="text" id="position" name="position"></div>
+<div><label class="f" for="company"><span class="t en">Company or brand *</span><span class="t fr">Entreprise ou marque *</span><span class="t ar">الشركة أو العلامة *</span></label><input type="text" id="company" name="company or brand" required></div>
+<div><label class="f" for="email"><span class="t en">Email *</span><span class="t fr">E-mail *</span><span class="t ar">البريد الإلكتروني *</span></label><input type="email" id="email" name="email" required autocomplete="email"></div>
+<div><label class="f" for="phone"><span class="t en">Phone / WhatsApp <small>with country code</small></span><span class="t fr">Téléphone / WhatsApp <small>avec indicatif</small></span><span class="t ar">الهاتف / واتساب <small>مع رمز الدولة</small></span></label><input type="tel" id="phone" name="phone or whatsapp" autocomplete="tel"></div>
+<div><label class="f" for="web"><span class="t en">Website or Instagram</span><span class="t fr">Site web ou Instagram</span><span class="t ar">الموقع الإلكتروني أو إنستغرام</span></label><input type="text" id="web" name="website or instagram"></div>
 </div>
 </div>
 
 <div class="card">
-<h2><span>02</span><b data-k="s2">What are we creating together?</b></h2>
-<p class="lead" data-k="l2">Choose all that apply.</p>
-<div class="choices" role="group">
-<label class="choice"><input type="checkbox" name="event type" value="Product launch"><span data-k="c_launch">Product launch</span></label>
-<label class="choice"><input type="checkbox" name="event type" value="Brand pop-up"><span data-k="c_popup">Brand pop-up</span></label>
-<label class="choice"><input type="checkbox" name="event type" value="Corporate gathering"><span data-k="c_corp">Corporate gathering</span></label>
-<label class="choice"><input type="checkbox" name="event type" value="Other brand event"><span data-k="c_other">Other brand event</span></label>
+<h2><span class="n">02</span><span class="t en">Type of event</span><span class="t fr">Type d’événement</span><span class="t ar">نوع الفعالية</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="checkbox" name="event type" value="Product launch"><span><span class="t en">Product launch</span><span class="t fr">Lancement de produit</span><span class="t ar">إطلاق منتج</span></span></label>
+<label class="choice"><input type="checkbox" name="event type" value="Brand showcase"><span><span class="t en">Brand showcase</span><span class="t fr">Vitrine de marque</span><span class="t ar">عرض للعلامة</span></span></label>
+<label class="choice"><input type="checkbox" name="event type" value="Pop-up"><span><span class="t en">Pop-up</span><span class="t fr">Pop-up</span><span class="t ar">متجر مؤقت</span></span></label>
+<label class="choice"><input type="checkbox" name="event type" value="Corporate event"><span><span class="t en">Corporate event</span><span class="t fr">Événement d’entreprise</span><span class="t ar">فعالية مؤسسية</span></span></label>
+<label class="choice"><input type="checkbox" name="event type" value="Exhibition or trade show"><span><span class="t en">Exhibition or trade show</span><span class="t fr">Exposition ou salon professionnel</span><span class="t ar">معرض أو تجارة</span></span></label>
+<label class="choice"><input type="checkbox" name="event type" value="Other"><span><span class="t en">Other</span><span class="t fr">Autre</span><span class="t ar">أخرى</span></span></label>
 </div>
-<div class="grid" style="margin-top:20px">
-<div class="full"><label for="event" data-k="f_event">Event name, product or campaign</label><input type="text" id="event" name="event name, product or campaign"></div>
-<div><label for="city" data-k="f_city">City, country and time zone</label><input type="text" id="city" name="city, country and time zone"></div>
-<div><label for="dates" data-k="f_dates">Preferred dates and hours</label><input type="text" id="dates" name="preferred dates and hours"></div>
-<div><label for="alt" data-k="f_alt">Alternative dates</label><input type="text" id="alt" name="alternative dates"></div>
-<div><label for="guests" data-k="f_guests">Guests / peak capacity</label><input type="text" id="guests" name="guests / peak capacity"></div>
-<div class="full"><label for="attend" data-k="f_attend">Who will attend?</label><textarea id="attend" name="who will attend"></textarea><p class="hint" data-k="h_attend">Include VIPs, press, customers or employees and any specific guest needs.</p></div>
-<div class="full"><label for="goal" data-k="f_goal">What is the main goal?</label><textarea id="goal" name="main goal"></textarea></div>
-<div class="full"><label for="measure" data-k="f_measure">How will you measure success?</label><textarea id="measure" name="success measure"></textarea><p class="hint" data-k="h_measure">For example sales, sign-ups or press coverage.</p></div>
+<div class="grid" style="margin-top:18px">
+<div><label class="f" for="event"><span class="t en">Event name or product</span><span class="t fr">Nom de l’événement ou du produit</span><span class="t ar">اسم الفعالية أو المنتج</span></label><input type="text" id="event" name="event name or product"></div>
+<div><label class="f" for="other"><span class="t en">Other event type</span><span class="t fr">Autre type d’événement</span><span class="t ar">نوع فعالية آخر</span></label><input type="text" id="other" name="other event type"></div>
 </div>
 </div>
 
 <div class="card">
-<h2><span>03</span><b data-k="s3">Scope &amp; investment</b></h2>
-<div class="grid">
-<div><label for="budget" data-k="f_budget">Estimated budget range and currency</label><input type="text" id="budget" name="estimated budget range and currency"></div>
-<div><label for="proposal" data-k="f_proposal">When do you need our proposal?</label><input type="date" id="proposal" name="proposal needed by"></div>
-<div class="full"><label for="cover" data-k="f_cover">What must it cover?</label><textarea id="cover" name="what must it cover"></textarea><p class="hint" data-k="h_cover">Include taxes, travel or venue costs.</p></div>
-<div class="full"><label for="contact" data-k="f_contact">Preferred contact method and meeting times</label><input type="text" id="contact" name="preferred contact method and meeting times"></div>
-</div>
-<p class="note" data-k="note3">Please allow at least four weeks before the event, and longer for large builds or international projects.</p>
-</div>
-
-<div class="card">
-<h2><span>04</span><b data-k="s4">The world we’ll build</b></h2>
-<p class="lead" data-k="l4">Imagine the moment guests walk in. Tell us what makes this world unmistakably yours.</p>
-<div class="grid">
-<div class="full"><label for="journey" data-k="f_journey">What should guests see, feel and remember?</label><textarea id="journey" name="guest journey"></textarea><p class="hint" data-k="h_journey">Describe the journey from entrance to finale.</p></div>
-<div class="full"><label for="centre" data-k="f_centre">What should take centre stage?</label><textarea id="centre" name="centre stage"></textarea><p class="hint" data-k="h_centre">Include product size, key message and any reveal or demo.</p></div>
-<div><label for="brand" data-k="f_brand">Brand colours, materials and must-haves</label><textarea id="brand" name="brand colours, materials and must-haves"></textarea></div>
-<div><label for="avoid" data-k="f_avoid">What should we avoid?</label><textarea id="avoid" name="what to avoid"></textarea></div>
-<div class="full"><label for="links" data-k="f_links">Links to AI images, moodboards, brand guidelines or campaign assets</label><textarea id="links" name="links"></textarea><p class="hint" data-k="h_links">Paste links to shared folders (Google Drive, Dropbox, WeTransfer and similar).</p></div>
+<h2><span class="n">03</span><span class="t en">Expected guest count</span><span class="t fr">Nombre d’invités prévu</span><span class="t ar">عدد الضيوف المتوقع</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="guest count" value="Under 50"><span><span class="t en">Under 50</span><span class="t fr">Moins de 50</span><span class="t ar">أقل من 50</span></span></label>
+<label class="choice"><input type="radio" name="guest count" value="50-99"><span>50–99</span></label>
+<label class="choice"><input type="radio" name="guest count" value="100-249"><span>100–249</span></label>
+<label class="choice"><input type="radio" name="guest count" value="250-499"><span>250–499</span></label>
+<label class="choice"><input type="radio" name="guest count" value="500-999"><span>500–999</span></label>
+<label class="choice"><input type="radio" name="guest count" value="1,000+"><span>1,000+</span></label>
 </div>
 </div>
 
 <div class="card">
-<h2><span>05</span><b data-k="s5">Venue &amp; production</b></h2>
-<div class="grid">
-<div class="full"><label for="venue" data-k="f_venue">Venue name, address and booking status</label><textarea id="venue" name="venue"></textarea></div>
-<div><label for="space" data-k="f_space">Indoor / outdoor, floor area and ceiling height</label><input type="text" id="space" name="indoor or outdoor, floor area and ceiling height"></div>
-<div><label for="windows" data-k="f_windows">Installation and dismantling windows</label><input type="text" id="windows" name="installation and dismantling windows"></div>
-<div class="full"><label for="venuecontact" data-k="f_vcontact">Venue contact and phone or email</label><input type="text" id="venuecontact" name="venue contact"></div>
-<div class="full"><label for="logistics" data-k="f_logistics">Access, loading, power, rigging, accessibility, permits, safety rules or weather backup</label><textarea id="logistics" name="access and logistics"></textarea></div>
+<h2><span class="n">04</span><span class="t en">Event location</span><span class="t fr">Lieu de l’événement</span><span class="t ar">مكان الفعالية</span></h2>
+<div class="grid" style="margin-top:14px">
+<div><label class="f" for="city"><span class="t en">Country and city</span><span class="t fr">Pays et ville</span><span class="t ar">الدولة والمدينة</span></label><input type="text" id="city" name="country and city"></div>
+<div><label class="f" for="venue"><span class="t en">Venue name, if known</span><span class="t fr">Nom du lieu, si connu</span><span class="t ar">اسم المكان إن كان معروفاً</span></label><input type="text" id="venue" name="venue name"></div>
+</div>
+<div class="choices" style="margin-top:18px">
+<label class="choice"><input type="radio" name="setting" value="Indoor"><span><span class="t en">Indoor</span><span class="t fr">Intérieur</span><span class="t ar">داخلي</span></span></label>
+<label class="choice"><input type="radio" name="setting" value="Outdoor"><span><span class="t en">Outdoor</span><span class="t fr">Extérieur</span><span class="t ar">خارجي</span></span></label>
+<label class="choice"><input type="radio" name="setting" value="Both"><span><span class="t en">Both</span><span class="t fr">Les deux</span><span class="t ar">كلاهما</span></span></label>
+</div>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="venue status" value="Venue confirmed"><span><span class="t en">Venue confirmed</span><span class="t fr">Lieu confirmé</span><span class="t ar">المكان مؤكد</span></span></label>
+<label class="choice"><input type="radio" name="venue status" value="Venue under consideration"><span><span class="t en">Venue under consideration</span><span class="t fr">Lieu à l’étude</span><span class="t ar">المكان قيد الدراسة</span></span></label>
+<label class="choice"><input type="radio" name="venue status" value="We would like to discover your exclusive venue in Lebanon"><span><span class="t en">We would like to discover your exclusive venue in Lebanon</span><span class="t fr">Nous aimerions découvrir votre lieu exclusif au Liban</span><span class="t ar">نرغب في اكتشاف مكانكم الحصري في لبنان</span></span></label>
 </div>
 </div>
 
 <div class="card">
-<h2><span>06</span><b data-k="s6">Where would you like our support?</b></h2>
-<p class="lead" data-k="l6">Choose all that apply.</p>
-<div class="choices" role="group">
-<label class="choice"><input type="checkbox" name="support" value="Design & fabrication"><span data-k="sup1">Design &amp; fabrication</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Installation & removal"><span data-k="sup2">Installation &amp; removal</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Lighting & projections"><span data-k="sup3">Lighting &amp; projections</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Sound & entertainment"><span data-k="sup4">Sound &amp; entertainment</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Planning & staffing"><span data-k="sup5">Planning &amp; staffing</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Custom mascots"><span data-k="sup6">Custom mascots</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Photo & video"><span data-k="sup7">Photo &amp; video</span></label>
-<label class="choice"><input type="checkbox" name="support" value="Food & drinks"><span data-k="sup8">Food &amp; drinks</span></label>
+<h2><span class="n">05</span><span class="t en">Event date</span><span class="t fr">Date de l’événement</span><span class="t ar">تاريخ الفعالية</span></h2>
+<div class="grid" style="margin-top:14px">
+<div><label class="f" for="dates"><span class="t en">Preferred date or dates</span><span class="t fr">Date ou dates souhaitées</span><span class="t ar">التاريخ أو التواريخ المفضلة</span></label><input type="text" id="dates" name="preferred dates"></div>
+<div><label class="f" for="hours"><span class="t en">Event hours and time zone</span><span class="t fr">Horaires et fuseau horaire</span><span class="t ar">ساعات الفعالية والمنطقة الزمنية</span></label><input type="text" id="hours" name="event hours and time zone"></div>
 </div>
-<div class="grid" style="margin-top:20px">
-<div class="full"><label for="arranged" data-k="f_arranged">What is already arranged?</label><textarea id="arranged" name="already arranged"></textarea><p class="hint" data-k="h_arranged">List suppliers, responsibilities, other services or anything else we should know.</p></div>
+<div class="choices" style="margin-top:18px">
+<label class="choice"><input type="radio" name="date type" value="Fixed date"><span><span class="t en">Fixed date</span><span class="t fr">Date fixe</span><span class="t ar">تاريخ محدد</span></span></label>
+<label class="choice"><input type="radio" name="date type" value="Flexible date"><span><span class="t en">Flexible date</span><span class="t fr">Date flexible</span><span class="t ar">تاريخ مرن</span></span></label>
+<label class="choice"><input type="radio" name="date type" value="To be discussed"><span><span class="t en">To be discussed</span><span class="t fr">À discuter</span><span class="t ar">للنقاش</span></span></label>
 </div>
+</div>
+
+<div class="card">
+<h2><span class="n">06</span><span class="t en">Estimated budget in USD</span><span class="t fr">Budget estimé en USD</span><span class="t ar">الميزانية التقديرية بالدولار</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="budget" value="5,000 to under 10,000 USD"><span>$5,000 – <span class="t en">under</span><span class="t fr">moins de</span><span class="t ar">أقل من</span> $10,000</span></label>
+<label class="choice"><input type="radio" name="budget" value="10,000 to under 20,000 USD"><span>$10,000 – <span class="t en">under</span><span class="t fr">moins de</span><span class="t ar">أقل من</span> $20,000</span></label>
+<label class="choice"><input type="radio" name="budget" value="20,000 to under 50,000 USD"><span>$20,000 – <span class="t en">under</span><span class="t fr">moins de</span><span class="t ar">أقل من</span> $50,000</span></label>
+<label class="choice"><input type="radio" name="budget" value="50,000 to under 100,000 USD"><span>$50,000 – <span class="t en">under</span><span class="t fr">moins de</span><span class="t ar">أقل من</span> $100,000</span></label>
+<label class="choice"><input type="radio" name="budget" value="100,000 USD or more"><span><span class="t en">$100,000 or more</span><span class="t fr">$100 000 ou plus</span><span class="t ar">$100,000 فأكثر</span></span></label>
+<label class="choice"><input type="radio" name="budget" value="To be discussed"><span><span class="t en">To be discussed</span><span class="t fr">À discuter</span><span class="t ar">للنقاش</span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">07</span><span class="t en">What atmosphere do you have in mind?</span><span class="t fr">Quelle ambiance imaginez-vous ?</span><span class="t ar">ما الأجواء التي تتصورونها؟</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="checkbox" name="atmosphere" value="Magical & fairytale"><span><span class="t en">Magical &amp; fairytale</span><span class="t fr">Magique &amp; féerique</span><span class="t ar">ساحر وحكائي</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Luxury & elegance"><span><span class="t en">Luxury &amp; elegance</span><span class="t fr">Luxe &amp; élégance</span><span class="t ar">فخامة وأناقة</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Futuristic & innovative"><span><span class="t en">Futuristic &amp; innovative</span><span class="t fr">Futuriste &amp; innovant</span><span class="t ar">مستقبلي ومبتكر</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Surreal & dreamlike"><span><span class="t en">Surreal &amp; dreamlike</span><span class="t fr">Surréaliste &amp; onirique</span><span class="t ar">سريالي وحالم</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Natural & organic"><span><span class="t en">Natural &amp; organic</span><span class="t fr">Naturel &amp; organique</span><span class="t ar">طبيعي وعضوي</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Artistic & conceptual"><span><span class="t en">Artistic &amp; conceptual</span><span class="t fr">Artistique &amp; conceptuel</span><span class="t ar">فني ومفاهيمي</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Bold & colourful"><span><span class="t en">Bold &amp; colourful</span><span class="t fr">Audacieux &amp; coloré</span><span class="t ar">جريء وملون</span></span></label>
+<label class="choice"><input type="checkbox" name="atmosphere" value="Surprise us"><span><span class="t en">Surprise us</span><span class="t fr">Surprenez-nous</span><span class="t ar">فاجئونا</span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">08</span><span class="t en">What is your main goal?</span><span class="t fr">Quel est votre objectif principal ?</span><span class="t ar">ما هدفكم الرئيسي؟</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="main goal" value="Build brand awareness"><span><span class="t en">Build brand awareness</span><span class="t fr">Renforcer la notoriété</span><span class="t ar">بناء وعي بالعلامة</span></span></label>
+<label class="choice"><input type="radio" name="main goal" value="Launch a product"><span><span class="t en">Launch a product</span><span class="t fr">Lancer un produit</span><span class="t ar">إطلاق منتج</span></span></label>
+<label class="choice"><input type="radio" name="main goal" value="Attract new customers"><span><span class="t en">Attract new customers</span><span class="t fr">Attirer de nouveaux clients</span><span class="t ar">جذب عملاء جدد</span></span></label>
+<label class="choice"><input type="radio" name="main goal" value="Create social media content"><span><span class="t en">Create social media content</span><span class="t fr">Créer du contenu pour les réseaux</span><span class="t ar">إنتاج محتوى لوسائل التواصل</span></span></label>
+<label class="choice"><input type="radio" name="main goal" value="Increase sales"><span><span class="t en">Increase sales</span><span class="t fr">Augmenter les ventes</span><span class="t ar">زيادة المبيعات</span></span></label>
+<label class="choice"><input type="radio" name="main goal" value="Create a memorable experience"><span><span class="t en">Create a memorable experience</span><span class="t fr">Créer une expérience mémorable</span><span class="t ar">خلق تجربة لا تُنسى</span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">09</span><span class="t en">Which services would you like?</span><span class="t fr">Quels services souhaitez-vous ?</span><span class="t ar">ما الخدمات التي تودون؟</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="checkbox" name="services" value="Creative direction"><span><span class="t en">Creative direction</span><span class="t fr">Direction artistique</span><span class="t ar">الإخراج الإبداعي</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Interior architecture & set design"><span><span class="t en">Interior architecture &amp; set design</span><span class="t fr">Architecture intérieure &amp; scénographie</span><span class="t ar">العمارة الداخلية وتصميم المسرح</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Large-scale custom décor"><span><span class="t en">Large-scale custom décor</span><span class="t fr">Décor sur mesure à grande échelle</span><span class="t ar">ديكور مخصص بمقاييس كبيرة</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Custom mascots"><span><span class="t en">Custom mascots</span><span class="t fr">Mascottes sur mesure</span><span class="t ar">شخصيات ماسكوت مخصصة</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Lighting & projections"><span><span class="t en">Lighting &amp; projections</span><span class="t fr">Éclairage &amp; projections</span><span class="t ar">الإضاءة والعروض الضوئية</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Photography & video"><span><span class="t en">Photography &amp; video</span><span class="t fr">Photo &amp; vidéo</span><span class="t ar">التصوير الفوتوغرافي والفيديو</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="DJ & entertainment"><span><span class="t en">DJ &amp; entertainment</span><span class="t fr">DJ &amp; animation</span><span class="t ar">دي جي والترفيه</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Live performers"><span><span class="t en">Live performers</span><span class="t fr">Artistes en direct</span><span class="t ar">فنانون مباشرون</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Food & drinks"><span><span class="t en">Food &amp; drinks</span><span class="t fr">Restauration &amp; boissons</span><span class="t ar">الطعام والمشروبات</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Hosts & guest management"><span><span class="t en">Hosts &amp; guest management</span><span class="t fr">Hôtes &amp; gestion des invités</span><span class="t ar">المضيفون وإدارة الضيوف</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="Full event management"><span><span class="t en">Full event management</span><span class="t fr">Gestion complète de l’événement</span><span class="t ar">إدارة الفعالية بالكامل</span></span></label>
+<label class="choice"><input type="checkbox" name="services" value="The complete experience"><span><span class="t en">The complete experience</span><span class="t fr">L’expérience complète</span><span class="t ar">التجربة الكاملة</span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">10</span><span class="t en">How much creative freedom do we have?</span><span class="t fr">Quelle liberté créative avons-nous ?</span><span class="t ar">ما مقدار الحرية الإبداعية المتاحة لنا؟</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="creative freedom" value="We have a precise concept"><span><span class="t en">We have a precise concept</span><span class="t fr">Nous avons un concept précis</span><span class="t ar">لدينا مفهوم محدد</span></span></label>
+<label class="choice"><input type="radio" name="creative freedom" value="Help us develop our ideas"><span><span class="t en">Help us develop our ideas</span><span class="t fr">Aidez-nous à développer nos idées</span><span class="t ar">ساعدونا في تطوير أفكارنا</span></span></label>
+<label class="choice"><input type="radio" name="creative freedom" value="Complete creative freedom"><span><span class="t en">Complete creative freedom</span><span class="t fr">Liberté créative totale</span><span class="t ar">حرية إبداعية كاملة</span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">11</span><span class="t en">How extraordinary do you want to go?</span><span class="t fr">Jusqu’où voulez-vous aller ?</span><span class="t ar">إلى أي مدى تريدون الذهاب في التميز؟</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="radio" name="extraordinary" value="Grand - oversized installations and statement pieces"><span><span class="t en">Grand<em>Oversized installations and statement pieces</em></span><span class="t fr">Grandiose<em>Installations surdimensionnées et pièces signature</em></span><span class="t ar">كبير<em>تركيبات ضخمة وقطع مميزة</em></span></span></label>
+<label class="choice"><input type="radio" name="extraordinary" value="Immersive - a complete transformation of the venue"><span><span class="t en">Immersive<em>A complete transformation of the venue</em></span><span class="t fr">Immersif<em>Une transformation complète du lieu</em></span><span class="t ar">غامر<em>تحويل كامل للمكان</em></span></span></label>
+<label class="choice"><input type="radio" name="extraordinary" value="Beyond Reality - custom structures, projections and live entertainment"><span><span class="t en">Beyond Reality<em>A world of custom structures, projections and live entertainment</em></span><span class="t fr">Au-delà de la réalité<em>Un monde de structures sur mesure, projections et spectacles en direct</em></span><span class="t ar">ما وراء الواقع<em>عالم من الهياكل المخصصة والعروض الضوئية والترفيه المباشر</em></span></span></label>
+</div>
+</div>
+
+<div class="card">
+<h2><span class="n">12</span><span class="t en">Tell us about your dream event</span><span class="t fr">Décrivez-nous votre événement idéal</span><span class="t ar">حدثونا عن فعاليتكم المثالية</span></h2>
+<label class="f" for="dream" style="margin-top:14px"><span class="t en">What should guests see, feel or remember? Include any must-haves or restrictions.</span><span class="t fr">Que doivent voir, ressentir ou retenir les invités ? Indiquez les indispensables ou les contraintes.</span><span class="t ar">ماذا يجب أن يرى الضيوف ويشعروا به أو يتذكروه؟ اذكروا ما لا غنى عنه وأي قيود.</span></label>
+<textarea id="dream" name="dream event"></textarea>
+</div>
+
+<div class="card">
+<h2><span class="n">13</span><span class="t en">Inspiration &amp; references</span><span class="t fr">Inspiration &amp; références</span><span class="t ar">الإلهام والمراجع</span></h2>
+<div class="choices" style="margin-top:14px">
+<label class="choice"><input type="checkbox" name="references" value="Pinterest board"><span>Pinterest</span></label>
+<label class="choice"><input type="checkbox" name="references" value="AI images"><span><span class="t en">AI images</span><span class="t fr">Images IA</span><span class="t ar">صور بالذكاء الاصطناعي</span></span></label>
+<label class="choice"><input type="checkbox" name="references" value="Brand guidelines"><span><span class="t en">Brand guidelines</span><span class="t fr">Charte graphique</span><span class="t ar">هوية العلامة</span></span></label>
+<label class="choice"><input type="checkbox" name="references" value="Photos or videos"><span><span class="t en">Photos or videos</span><span class="t fr">Photos ou vidéos</span><span class="t ar">صور أو فيديوهات</span></span></label>
+<label class="choice"><input type="checkbox" name="references" value="None yet"><span><span class="t en">None yet</span><span class="t fr">Rien pour l’instant</span><span class="t ar">لا شيء بعد</span></span></label>
+</div>
+<label class="f" for="links" style="margin-top:18px"><span class="t en">Links to your references (Google Drive, Dropbox, WeTransfer or similar)</span><span class="t fr">Liens vers vos références (Google Drive, Dropbox, WeTransfer ou similaire)</span><span class="t ar">روابط المراجع (Google Drive أو Dropbox أو WeTransfer أو ما شابه)</span></label>
+<textarea id="links" name="reference links" style="min-height:70px"></textarea>
 </div>
 
 <div class="submit">
-<button class="send" type="submit" id="send" data-k="send">Send my brief</button>
+<button class="send" type="submit" id="send"><span class="t en">Send my brief</span><span class="t fr">Envoyer mon brief</span><span class="t ar">أرسلوا طلبكم</span></button>
 <p id="result" role="status"></p>
 </div>
 </form>
 
 <footer>
-<span data-k="footer">Questions? Email</span> <a href="mailto:scenography.arabia@gmail.com">scenography.arabia@gmail.com</a>
+<span class="t en">Questions? Email</span><span class="t fr">Des questions ? Écrivez à</span><span class="t ar">لديكم أسئلة؟ راسلونا على</span> <a href="mailto:scenography.arabia@gmail.com">scenography.arabia@gmail.com</a>
 </footer>
 </main>
 
 <script>
-const T={
-en:{back:'scenography.arabia',translate:'Language',kicker:'EVENT BRIEF',h1:'Tell us about your brand event',intro:'Fill in what you can, and write “TBC” for open details. We reply within a few working days.',
-s1:'Who is leading the project?',l1:'Your contact details and who makes the final decision.',f_name:'Full name and role *',f_company:'Company or brand *',f_email:'Work email *',f_phone:'Phone / WhatsApp <small>with country code</small>',f_web:'Website or social profile',f_decider:'Final decision-maker and approval deadline',
-s2:'What are we creating together?',l2:'Choose all that apply.',c_launch:'Product launch',c_popup:'Brand pop-up',c_corp:'Corporate gathering',c_other:'Other brand event',f_event:'Event name, product or campaign',f_city:'City, country and time zone',f_dates:'Preferred dates and hours',f_alt:'Alternative dates',f_guests:'Guests / peak capacity',f_attend:'Who will attend?',h_attend:'Include VIPs, press, customers or employees and any specific guest needs.',f_goal:'What is the main goal?',f_measure:'How will you measure success?',h_measure:'For example sales, sign-ups or press coverage.',
-s3:'Scope & investment',f_budget:'Estimated budget range and currency',f_proposal:'When do you need our proposal?',f_cover:'What must it cover?',h_cover:'Include taxes, travel or venue costs.',f_contact:'Preferred contact method and meeting times',note3:'Please allow at least four weeks before the event, and longer for large builds or international projects.',
-s4:'The world we’ll build',l4:'Imagine the moment guests walk in. Tell us what makes this world unmistakably yours.',f_journey:'What should guests see, feel and remember?',h_journey:'Describe the journey from entrance to finale.',f_centre:'What should take centre stage?',h_centre:'Include product size, key message and any reveal or demo.',f_brand:'Brand colours, materials and must-haves',f_avoid:'What should we avoid?',f_links:'Links to AI images, moodboards, brand guidelines or campaign assets',h_links:'Paste links to shared folders (Google Drive, Dropbox, WeTransfer and similar).',
-s5:'Venue & production',f_venue:'Venue name, address and booking status',f_space:'Indoor / outdoor, floor area and ceiling height',f_windows:'Installation and dismantling windows',f_vcontact:'Venue contact and phone or email',f_logistics:'Access, loading, power, rigging, accessibility, permits, safety rules or weather backup',
-s6:'Where would you like our support?',l6:'Choose all that apply.',sup1:'Design & fabrication',sup2:'Installation & removal',sup3:'Lighting & projections',sup4:'Sound & entertainment',sup5:'Planning & staffing',sup6:'Custom mascots',sup7:'Photo & video',sup8:'Food & drinks',f_arranged:'What is already arranged?',h_arranged:'List suppliers, responsibilities, other services or anything else we should know.',
-send:'Send my brief',sending:'Sending…',thanks:'Thank you. Your brief has been sent, and we will reply to your email soon.',required:'Please fill in the required fields marked *.',fail:'Sorry, the brief could not be sent. Please try again, or email scenography.arabia@gmail.com directly.',footer:'Questions? Email'},
-fr:{back:'scenography.arabia',translate:'Langue',kicker:'BRIEF D’ÉVÉNEMENT',h1:'Parlez-nous de votre événement de marque',intro:'Remplissez ce que vous pouvez et écrivez « À confirmer » pour les détails non définis. Nous répondons sous quelques jours ouvrés.',
-s1:'Qui dirige le projet ?',l1:'Vos coordonnées et la personne qui prend la décision finale.',f_name:'Nom complet et fonction *',f_company:'Entreprise ou marque *',f_email:'E-mail professionnel *',f_phone:'Téléphone / WhatsApp <small>avec l’indicatif pays</small>',f_web:'Site web ou profil réseaux sociaux',f_decider:'Décideur final et date limite d’approbation',
-s2:'Que créons-nous ensemble ?',l2:'Cochez toutes les options qui s’appliquent.',c_launch:'Lancement de produit',c_popup:'Pop-up de marque',c_corp:'Événement d’entreprise',c_other:'Autre événement de marque',f_event:'Nom de l’événement, du produit ou de la campagne',f_city:'Ville, pays et fuseau horaire',f_dates:'Dates et horaires souhaités',f_alt:'Dates alternatives',f_guests:'Nombre d’invités / capacité maximale',f_attend:'Qui assistera ?',h_attend:'Précisez les VIP, la presse, les clients ou les employés, ainsi que les besoins particuliers des invités.',f_goal:'Quel est l’objectif principal ?',f_measure:'Comment mesurerez-vous le succès ?',h_measure:'Par exemple : ventes, inscriptions ou couverture médiatique.',
-s3:'Portée & investissement',f_budget:'Fourchette de budget estimée et devise',f_proposal:'Quand avez-vous besoin de notre proposition ?',f_cover:'Que doit-elle couvrir ?',h_cover:'Incluez les taxes, les frais de déplacement ou de lieu.',f_contact:'Mode de contact préféré et horaires de rendez-vous',note3:'Prévoyez au moins quatre semaines avant l’événement, et davantage pour les grandes constructions ou les projets internationaux.',
-s4:'Le monde que nous allons créer',l4:'Imaginez l’instant où vos invités entrent. Dites-nous ce qui rend cet univers unique et bien à vous.',f_journey:'Que doivent voir, ressentir et retenir les invités ?',h_journey:'Décrivez le parcours de l’entrée jusqu’au final.',f_centre:'Qu’est-ce qui doit être au centre de la scène ?',h_centre:'Indiquez la taille du produit, le message clé et toute présentation ou démonstration.',f_brand:'Couleurs, matériaux et indispensables de la marque',f_avoid:'Que devons-nous éviter ?',f_links:'Liens vers des images IA, moodboards, chartes graphiques ou supports de campagne',h_links:'Collez des liens vers vos dossiers partagés (Google Drive, Dropbox, WeTransfer, etc.).',
-s5:'Lieu & production',f_venue:'Nom du lieu, adresse et statut de réservation',f_space:'Intérieur / extérieur, surface et hauteur sous plafond',f_windows:'Créneaux d’installation et de démontage',f_vcontact:'Contact du lieu, téléphone ou e-mail',f_logistics:'Accès, chargement, électricité, accroche, accessibilité, autorisations, règles de sécurité ou solution de repli en cas de météo',
-s6:'Sur quel soutien comptez-vous ?',l6:'Cochez toutes les options qui s’appliquent.',sup1:'Conception & fabrication',sup2:'Installation & démontage',sup3:'Éclairage & projections',sup4:'Son & animation',sup5:'Planification & personnel',sup6:'Mascottes sur mesure',sup7:'Photo & vidéo',sup8:'Restauration & boissons',f_arranged:'Qu’est-ce qui est déjà organisé ?',h_arranged:'Indiquez les fournisseurs, les responsabilités, les autres services ou tout ce que nous devons savoir.',
-send:'Envoyer ma demande',sending:'Envoi en cours…',thanks:'Merci. Votre brief a été envoyé, nous vous répondrons par e-mail très prochainement.',required:'Merci de remplir les champs obligatoires marqués *.',fail:'Désolé, le brief n’a pas pu être envoyé. Réessayez, ou écrivez directement à scenography.arabia@gmail.com.',footer:'Des questions ? Écrivez à'},
-ar:{back:'scenography.arabia',translate:'اللغة',kicker:'طلب تنفيذ فعالية',h1:'أخبرونا عن فعاليتكم للعلامة التجارية',intro:'املؤوا ما تستطيعون، واكتبوا «لاحقاً» للتفاصيل غير المحسومة. نرد خلال أيام عمل قليلة.',
-s1:'من يقود المشروع؟',l1:'بيانات التواصل، ومن يملك القرار النهائي.',f_name:'الاسم الكامل والمسمى الوظيفي *',f_company:'الشركة أو العلامة التجارية *',f_email:'البريد الإلكتروني للعمل *',f_phone:'الهاتف / واتساب <small>مع رمز الدولة</small>',f_web:'الموقع الإلكتروني أو حساب التواصل',f_decider:'صاحب القرار النهائي وموعد الموافقة',
-s2:'ماذا ننشئ معاً؟',l2:'اختاروا كل ما ينطبق.',c_launch:'إطلاق منتج',c_popup:'متجر مؤقت للعلامة',c_corp:'فعالية مؤسسية',c_other:'فعالية أخرى للعلامة',f_event:'اسم الفعالية أو المنتج أو الحملة',f_city:'المدينة والدولة والمنطقة الزمنية',f_dates:'التواريخ والأوقات المفضلة',f_alt:'تواريخ بديلة',f_guests:'عدد الضيوف / أقصى سعة',f_attend:'من سيحضر؟',h_attend:'اذكروا كبار الضيوف والإعلام والعملاء أو الموظفين، وأي احتياجات خاصة للضيوف.',f_goal:'ما الهدف الرئيسي؟',f_measure:'كيف ستقيسون النجاح؟',h_measure:'مثل: المبيعات أو التسجيلات أو التغطية الإعلامية.',
-s3:'النطاق والاستثمار',f_budget:'نطاق الميزانية التقريبي والعملة',f_proposal:'متى تحتاجون إلى عرضنا؟',f_cover:'ما الذي يجب أن يشمله؟',h_cover:'اشملوا الضرائب وتكاليف السفر أو المكان.',f_contact:'وسيلة التواصل المفضلة وأوقات الاجتماعات',note3:'يرجى ترك أربعة أسابيع على الأقل قبل الفعالية، وفترة أطول للتجهيزات الكبيرة أو المشاريع الدولية.',
-s4:'العالم الذي سنبنيه',l4:'تخيلوا لحظة دخول ضيوفكم. أخبرونا ما الذي يجعل هذا العالم مميزاً لكم.',f_journey:'ماذا يرى الضيوف ويشعرون به ويتذكرون؟',h_journey:'صفوا الرحلة من المدخل حتى الختام.',f_centre:'ما الذي يجب أن يكون في المركز؟',h_centre:'اذكروا حجم المنتج والرسالة الأساسية وأي عرض أو تجربة.',f_brand:'ألوان العلامة وموادها وما لا غنى عنه',f_avoid:'ما الذي يجب أن نتجنبه؟',f_links:'روابط لصور الذكاء الاصطناعي أو لوحات الإلهام أو هوية العلامة أو مواد الحملة',h_links:'الصقوا روابط المجلدات المشتركة (Google Drive أو Dropbox أو WeTransfer وغيرها).',
-s5:'المكان والإنتاج',f_venue:'اسم المكان وعنوانه وحالة الحجز',f_space:'داخلي / خارجي، والمساحة وارتفاع السقف',f_windows:'أوقات التركيب والتفكيك',f_vcontact:'جهة الاتصال بالمكان والهاتف أو البريد',f_logistics:'الوصول والتحميل والكهرباء والتعليق والتجهيزات لذوي الاحتياجات والتصاريح وقواعد السلامة وخطة الطقس البديلة',
-s6:'أين تودون دعمنا؟',l6:'اختاروا كل ما ينطبق.',sup1:'التصميم والتصنيع',sup2:'التركيب والإزالة',sup3:'الإضاءة والعروض الضوئية',sup4:'الصوت والترفيه',sup5:'التخطيط والكوادر',sup6:'شخصيات ماسكوت مخصصة',sup7:'التصوير الفوتوغرافي والفيديو',sup8:'الطعام والمشروبات',f_arranged:'ما الذي تم ترتيبه بالفعل؟',h_arranged:'اذكروا الموردين والمسؤوليات والخدمات الأخرى وأي معلومات أخرى نحتاجها.',
-send:'أرسلوا طلبكم',sending:'جارٍ الإرسال…',thanks:'شكراً لكم. تم إرسال الطلب، وسنرد على بريدكم قريباً.',required:'يرجى تعبئة الحقول المطلوبة المعلّمة بـ *.',fail:'عذراً، تعذّر إرسال الطلب. حاولوا مرة أخرى، أو راسلونا مباشرة على scenography.arabia@gmail.com.',footer:'لديكم أسئلة؟ راسلونا على'}
+const M={
+en:{sending:'Sending…',send:'Send my brief',thanks:'Thank you. Your brief has been sent, and we will reply to your email soon.',required:'Please fill in the required fields marked *.',fail:'Sorry, the brief could not be sent. Please try again, or email scenography.arabia@gmail.com directly.'},
+fr:{sending:'Envoi en cours…',send:'Envoyer mon brief',thanks:'Merci. Votre brief a été envoyé, nous vous répondrons par e-mail très prochainement.',required:'Merci de remplir les champs obligatoires marqués *.',fail:'Désolé, le brief n’a pas pu être envoyé. Réessayez, ou écrivez directement à scenography.arabia@gmail.com.'},
+ar:{sending:'جارٍ الإرسال…',send:'أرسلوا طلبكم',thanks:'شكراً لكم. تم إرسال الطلب، وسنرد على بريدكم قريباً.',required:'يرجى تعبئة الحقول المطلوبة المعلّمة بـ *.',fail:'عذراً، تعذّر إرسال الطلب. حاولوا مرة أخرى، أو راسلونا مباشرة على scenography.arabia@gmail.com.'}
 };
-let lang='en';
-const t=k=>T[lang][k]??T.en[k]??'';
+let lang='en',lastKey=null;
 const form=document.getElementById('brief'),btn=document.getElementById('send'),result=document.getElementById('result');
-let lastResult=null;
 function apply(){
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  document.querySelectorAll('[data-k]').forEach(e=>{if(e.id!=='send')e.innerHTML=t(e.dataset.k)});
-  btn.textContent=btn.disabled?t('sending'):t('send');
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===lang)));
-  if(lastResult){result.textContent=t(lastResult.key)}
+  if(!btn.disabled){btn.querySelectorAll('.t').forEach(s=>s.style.display='')}
+  if(lastKey){result.textContent=M[lang][lastKey]}
 }
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;apply()});
 form.addEventListener('submit',async e=>{
   e.preventDefault()
-  result.className='';result.textContent='';lastResult=null
+  result.className='';result.textContent='';lastKey=null
   const missing=[...form.querySelectorAll('[required]')].find(f=>!f.value.trim())
-  if(missing){result.className='err';lastResult={key:'required'};result.textContent=t('required');missing.focus();return}
-  btn.disabled=true;btn.textContent=t('sending')
+  if(missing){result.className='err';lastKey='required';result.textContent=M[lang].required;missing.focus();return}
+  btn.disabled=true
   try{
     const res=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
     const json=await res.json()
     if(!json.success)throw new Error(json.message||'Send failed')
-    result.className='ok';lastResult={key:'thanks'};result.textContent=t('thanks')
+    result.className='ok';lastKey='thanks';result.textContent=M[lang].thanks
     form.reset();btn.style.display='none'
     window.scrollTo({top:0,behavior:'smooth'})
   }catch(err){
-    result.className='err';lastResult={key:'fail'};result.textContent=t('fail')
-    btn.disabled=false;btn.textContent=t('send')
+    result.className='err';lastKey='fail';result.textContent=M[lang].fail
+    btn.disabled=false
   }
 })
 apply()
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
